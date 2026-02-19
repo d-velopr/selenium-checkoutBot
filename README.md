@@ -2,7 +2,7 @@
 
 ### A Python Selenium bot designed to automate Stripe checkouts using my simple online shop project
 
-## System Requirements :
+## System Requirements:
 1. Firefox browser installed
 2. Python3.7+
 3. `pip3 install geckoWebDriver && pip3 install selenium`
